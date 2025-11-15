@@ -1,0 +1,9 @@
+<svg width="260" height="60" viewBox="0 0 260 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icône blason vert -->
+  <path d="M30 15L40 20L40 35L30 45L20 35L20 20L30 15Z" fill="#00C896"/>
+  <path d="M30 25L35 30L30 35L25 30L30 25Z" fill="white"/>
+  
+  <!-- Texte Opale44 -->
+  <text x="65" y="32" font-family="Arial, sans-serif" font-size="20" font-weight="600" fill="#00C896">Opale44</text>
+  <text x="65" y="50" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#00C896" opacity="0.8">Agency</text>
+</svg>

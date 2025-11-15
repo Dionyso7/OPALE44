@@ -1,0 +1,9 @@
+<svg width="260" height="60" viewBox="0 0 260 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Icône circulaire orange -->
+  <circle cx="30" cy="30" r="20" fill="#FF7A00" opacity="0.9"/>
+  <path d="M30 18L35 25H25L30 18Z" fill="white"/>
+  <path d="M30 42L25 35H35L30 42Z" fill="white"/>
+  
+  <!-- Texte Opale44 -->
+  <text x="65" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#FF7A00">Opale44</text>
+</svg>
